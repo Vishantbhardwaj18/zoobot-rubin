@@ -1,0 +1,9 @@
+FITS files inspected: 45
+Files with celestial CTYPE1/CTYPE2 WCS present: 0
+Files without a fully specified celestial WCS: 45
+
+IMPORTANT:
+The linear-matrix scale column is only a header-matrix scale proxy.
+It does not certify a sky-to-pixel projection when CTYPE1/CTYPE2 are absent.
+Do not insert RA---TAN / DEC--TAN (or any other projection) by guesswork.
+Ask Babamul maintainers to confirm the projection convention or obtain the original image WCS.

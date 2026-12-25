@@ -1,0 +1,19 @@
+QUERY: exact_ls_id
+SQL: SELECT ls_id_dr11, release, brickid, brickname, objid, type, ra, dec, brick_primary, fitbits, maskbits, ref_cat, ref_id, ref_epoch, pmra, pmdec, parallax, pmra_ivar, pmdec_ivar, parallax_ivar, shape_r, shape_r_ivar, shape_e1, shape_e1_ivar, shape_e2, shape_e2_ivar FROM ls_dr11.tractor_s WHERE ls_id_dr11 = 48423934625846930
+Rows returned: 1
+  ls_id_dr11=48423934625846930; release=11010; brickid=343928; objid=5778; type=EXP; ref_cat=; ref_id=0
+
+QUERY: fallback_release_brick_objid
+SQL: SELECT ls_id_dr11, release, brickid, brickname, objid, type, ra, dec, brick_primary, fitbits, maskbits, ref_cat, ref_id, ref_epoch, pmra, pmdec, parallax, pmra_ivar, pmdec_ivar, parallax_ivar, shape_r, shape_r_ivar, shape_e1, shape_e1_ivar, shape_e2, shape_e2_ivar FROM ls_dr11.tractor_s WHERE release = 11010 AND brickid = 343928 AND objid = 5778
+Rows returned: 1
+  ls_id_dr11=48423934625846930; release=11010; brickid=343928; objid=5778; type=EXP; ref_cat=; ref_id=0
+
+QUERY: control_known_neighbour
+SQL: SELECT ls_id_dr11, release, brickid, brickname, objid, type, ra, dec, brick_primary, fitbits, maskbits, ref_cat, ref_id, ref_epoch, pmra, pmdec, parallax, pmra_ivar, pmdec_ivar, parallax_ivar, shape_r, shape_r_ivar, shape_e1, shape_e1_ivar, shape_e2, shape_e2_ivar FROM ls_dr11.tractor_s WHERE ls_id_dr11 = 48423934625846933
+Rows returned: 1
+  ls_id_dr11=48423934625846933; release=11010; brickid=343928; objid=5781; type=EXP; ref_cat=; ref_id=0
+
+SUMMARY
+Missing source returned by exact ls_id query: True
+Missing source returned by release/brickid/objid fallback: True
+Interpretation: a row with blank ref_cat/ref_id can still be a successful catalogue row; retrieval success means the source row exists, not that every reference field is populated.
